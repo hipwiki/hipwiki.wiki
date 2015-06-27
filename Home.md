@@ -6,7 +6,7 @@ Greetings new HiP House member!
 A very warm welcome to Hillegass-Parker House (affectionately known as HiP)! Your house manager is 
 Brad Hunt and your current house president is Stephen Klavuhn. You can always reach the house manager by email at: hiphm@bsc.coop and the house president at hiphp@bsc.coop. 
 
-If you have any questions not answered below, you can search the house wiki (www.hip.coop), for more information about room bids, workshift descriptions, and many other topics, under the Internal section. If you can’t find what you need here, please feel free to contact us. For manager contact information please see http://hip.wikispot.org/People or the white board outside of the house office/mailroom. For information on things like move-in/move-out dates, rent deadlines, etc., please check out the current BSC calendar at http://www.bsc.coop/current-members/calendar. 
+If you have any questions not answered below, you can search the house wiki (www.hip.coop), for more information about room bids, workshift descriptions, and many other topics, under the Internal section. If you can’t find what you need here, please feel free to contact us. For manager contact information please see the white board outside of the house office/mailroom. For information on things like move-in/move-out dates, rent deadlines, etc., please check out the current BSC calendar at http://www.bsc.coop/current-members/calendar. 
 
 1: Move-ins for Spring 2015 will begin on January 15th. If you would like an early move-in date please email the HiP house manager at hiphm@bsc.coop. Early move-ins will be allocated on a first come, first served basis. 
 
@@ -20,8 +20,8 @@ You will owe 4.5 hours of workshift per week. For the first 2 weeks or so, every
 
 4: House Emails - You must join the Hip_Announce Email List! 
 Please subscribe to the house e-mail lists by sending blank messages to the following addresses: 
-hip_announce-join@lists.berkeley.edu 
-hip_house-join@lists.berkeley.edu 
+* hip_announce-join@lists.berkeley.edu 
+* hip_house-join@lists.berkeley.edu 
 Critical manager announcements (like when we’re having room bids) are done through hip_announce, and other important but unofficial announcements (like impromptu house social gatherings) are done through hip_house. You are responsible for reading your hip_announce emails. You will be held responsible for anything you miss (you may even be fined), so it's best to sign up for this list right away. 
 
 5: Room Responsibilities, Furniture and Storage 
@@ -43,4 +43,5 @@ If you expect mail to arrive at this address before you move in, please let us k
 
 Finally, note that smoking (of any kind) is restricted to areas 20 feet away from all buildings. In inclement weather, smoking near the carriage house is acceptable. 
 
-Sincerely, 
+Sincerely,
+Your Summer 2015 HiP Management Team
