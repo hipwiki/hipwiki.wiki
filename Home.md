@@ -4,7 +4,7 @@
 Greetings new HiP House member! 
 
 A very warm welcome to Hillegass-Parker House (affectionately known as HiP)! Your house manager is 
-77777777777 and your current house president is %%%%%%%%%%%%%%%. You can always reach the house manager by email at: hiphm@bsc.coop and the house president at hiphp@bsc.coop. 
+Brad Hunt and your current house president is Stephen Klavuhn. You can always reach the house manager by email at: hiphm@bsc.coop and the house president at hiphp@bsc.coop. 
 
 If you have any questions not answered below, you can search the house wiki (www.hip.coop), for more information about room bids, workshift descriptions, and many other topics, under the Internal section. If you can’t find what you need here, please feel free to contact us. For manager contact information please see http://hip.wikispot.org/People or the white board outside of the house office/mailroom. For information on things like move-in/move-out dates, rent deadlines, etc., please check out the current BSC calendar at http://www.bsc.coop/current-members/calendar. 
 
