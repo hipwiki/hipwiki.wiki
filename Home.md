@@ -6,7 +6,7 @@ Greetings new HiP House member!
 A very warm welcome to Hillegass-Parker House (affectionately known as HiP)! Your house manager is 
 77777777777 and your current house president is %%%%%%%%%%%%%%%. You can always reach the house manager by email at: hiphm@bsc.coop and the house president at hiphp@bsc.coop. 
 
-If you have any questions not answered below, you can search the house wiki (www.hip.coop), for more information about room bids, workshift descriptions, and many other topics, under the Internal section. If you can’t find what you need here, please feel free to contact us. For manager contact information please see [WWW]http://hip.wikispot.org/People or the white board outside of the house office/mailroom. For information on things like move-in/move-out dates, rent deadlines, etc., please check out the current BSC calendar at [WWW]http://www.bsc.coop/current-members/calendar. 
+If you have any questions not answered below, you can search the house wiki (www.hip.coop), for more information about room bids, workshift descriptions, and many other topics, under the Internal section. If you can’t find what you need here, please feel free to contact us. For manager contact information please see http://hip.wikispot.org/People or the white board outside of the house office/mailroom. For information on things like move-in/move-out dates, rent deadlines, etc., please check out the current BSC calendar at http://www.bsc.coop/current-members/calendar. 
 
 1: Move-ins for Spring 2015 will begin on January 15th. If you would like an early move-in date please email the HiP house manager at hiphm@bsc.coop. Early move-ins will be allocated on a first come, first served basis. 
 
@@ -16,7 +16,7 @@ The co-op is a complicated, high functioning environment and thus, your getting 
 If you have never lived in a BSC co-op, you must attend one of the co-op wide new member orientations; you will be fined if you do not attend. Please refer to the BSC website for more information. 
 
 3: Workshift starts the day you move in – don’t fall behind! The hours will pile up quickly and you could be fined. 
-You will owe 4.5 hours of workshift per week. For the first 2 weeks or so, everyone will physically sign up for temporary workshifts; after that, the workshift manager will assign you to permanent shifts based on your schedule and preferences, which you will submit online. Remember that workshifts start the day you move in. Sign up for temp workshifts on the paper packet across from the office on the first floor of Main House. If you have any workshift-related questions, you can contact our workshift manager, Corwin Bell, at hipwm@bsc.coop.
+You will owe 4.5 hours of workshift per week. For the first 2 weeks or so, everyone will physically sign up for temporary workshifts; after that, the workshift manager will assign you to permanent shifts based on your schedule and preferences, which you will submit online. Remember that workshifts start the day you move in. Sign up for temp workshifts on the paper packet across from the office on the first floor of Main House. If you have any workshift-related questions, you can contact our workshift manager, ^^^^^^^^, at hipwm@bsc.coop.
 
 4: House Emails - You must join the Hip_Announce Email List! 
 Please subscribe to the house e-mail lists by sending blank messages to the following addresses: 
