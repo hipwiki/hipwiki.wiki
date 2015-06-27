@@ -3,9 +3,10 @@
 ## New member welcome letter, Spring 2015
 Greetings new HiP House member! 
 
-A very warm welcome to Hillegass-Parker House (affectionately known as HiP)! Your house manager is Yolanda Castaneda and your current house president is Palmer Buchholz. You can always reach the house manager by email at: [hiphm@bsc.coop] and the house president at [hiphp@bsc.coop]. 
+A very warm welcome to Hillegass-Parker House (affectionately known as HiP)! Your house manager is 
+77777777777 and your current house president is %%%%%%%%%%%%%%%. You can always reach the house manager by email at: hiphm@bsc.coop and the house president at hiphp@bsc.coop. 
 
-If you have any questions not answered below, you can search the house wiki ([WWW]http://hip.wikispot.org), for more information about room bids, workshift descriptions, and many other topics, under the Internal section. If you can’t find what you need here, please feel free to contact us. For manager contact information please see [WWW]http://hip.wikispot.org/People or the white board outside of the house office/mailroom. For information on things like move-in/move-out dates, rent deadlines, etc., please check out the current BSC calendar at [WWW]http://www.bsc.coop/current-members/calendar. 
+If you have any questions not answered below, you can search the house wiki (www.hip.coop), for more information about room bids, workshift descriptions, and many other topics, under the Internal section. If you can’t find what you need here, please feel free to contact us. For manager contact information please see [WWW]http://hip.wikispot.org/People or the white board outside of the house office/mailroom. For information on things like move-in/move-out dates, rent deadlines, etc., please check out the current BSC calendar at [WWW]http://www.bsc.coop/current-members/calendar. 
 
 1: Move-ins for Spring 2015 will begin on January 15th. If you would like an early move-in date please email the HiP house manager at hiphm@bsc.coop. Early move-ins will be allocated on a first come, first served basis. 
 
