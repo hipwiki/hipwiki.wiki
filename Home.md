@@ -1,5 +1,5 @@
 # Welcome to Hip!
-
+![](https://4162443a-a-13aa4aa9-s-sites.googlegroups.com/a/bsc.coop/hip-house/home/spring12-a.jpg?attachauth=ANoY7coEcFEqRxdv3Og7ms6h3Znbrei7beKJxYavQHNQAzficrftFqiosKz96EJ8xVIQLJmWmxgHNLLhnWOw__0cLDxqB0kSpOWuAJVtkxgiJYX6wTpkbW8SINTnV_Iaot9BVTp_mLbJ_36384wipxCl1ZD5MT884r7iJbkzhqqVUjve_SbcpsjFI_Qz30c82jq_CwxXopy7-SqTUAZh1iJCc1brR-rjQw%3D%3D&attredirects=0)
 ## New member welcome letter, Spring 2015
 Greetings new HiP House member! 
 
