@@ -16,7 +16,7 @@ The co-op is a complicated, high functioning environment and thus, your getting 
 If you have never lived in a BSC co-op, you must attend one of the co-op wide new member orientations; you will be fined if you do not attend. Please refer to the BSC website for more information. 
 
 3: Workshift starts the day you move in – don’t fall behind! The hours will pile up quickly and you could be fined. 
-You will owe 4.5 hours of workshift per week. For the first 2 weeks or so, everyone will physically sign up for temporary workshifts; after that, the workshift manager will assign you to permanent shifts based on your schedule and preferences, which you will submit online. Remember that workshifts start the day you move in. Sign up for temp workshifts on the paper packet across from the office on the first floor of Main House. If you have any workshift-related questions, you can contact our workshift manager, ^^^^^^^^, at hipwm@bsc.coop.
+You will owe 4.5 hours of workshift per week. For the first 2 weeks or so, everyone will physically sign up for temporary workshifts; after that, the workshift manager will assign you to permanent shifts based on your schedule and preferences, which you will submit online. Remember that workshifts start the day you move in. Sign up for temp workshifts on the paper packet across from the office on the first floor of Main House. If you have any workshift-related questions, you can contact our workshift manager, Katie McCauley, at hipwm@bsc.coop.
 
 4: House Emails - You must join the Hip_Announce Email List! 
 Please subscribe to the house e-mail lists by sending blank messages to the following addresses: 
